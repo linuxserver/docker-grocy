@@ -24,6 +24,11 @@ Find us at:
 * [GitHub](https://github.com/linuxserver) - view the source for all of our repositories.
 * [Open Collective](https://opencollective.com/linuxserver) - please consider helping us by either donating or contributing to our budget
 
+# DEPRECATION NOTICE 
+This image is deprecated. We will not offer support for this image and it will not be updated.
+
+
+Upstream project provides no support outside of debian stable.
 # [linuxserver/grocy](https://github.com/linuxserver/docker-grocy)
 
 [![Scarf.io pulls](https://scarf.sh/installs-badge/linuxserver-ci/linuxserver%2Fgrocy?color=94398d&label-color=555555&logo-color=ffffff&style=for-the-badge&package-type=docker)](https://scarf.sh)
@@ -281,6 +286,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **19.12.26:** - Deprecate image due to lack of upstream support outside of stable debian versions.
 * **21.10.26:** - Rebase to Alpine 3.24.
 * **07.03.26:** - Rebase to Alpine 3.23 with php 8.5.
 * **02.05.24:** - Rebase to Alpine 3.21. Add php-opcache package.
