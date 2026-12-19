@@ -22,6 +22,8 @@ RUN \
     php85-pdo \
     php85-pdo_sqlite \
     php85-tokenizer && \
+  apk add --no-cache --repository=http://dl-cdn.alpinelinux.org/alpine/edge/main \
+    sqlite-libs=3.55.0-r0 && \
   echo "**** configure php-fpm to pass env vars ****" && \
   sed -E -i 's/^;?clear_env ?=.*$/clear_env = no/g' /etc/php85/php-fpm.d/www.conf && \
   grep -qxF 'clear_env = no' /etc/php85/php-fpm.d/www.conf || echo 'clear_env = no' >> /etc/php85/php-fpm.d/www.conf && \
